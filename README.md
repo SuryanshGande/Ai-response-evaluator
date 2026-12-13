@@ -22,10 +22,3 @@ Requires Python 3.8 or later, with no extra packages.
     python scripts/validate.py
     python scripts/summarize.py
 
-## How this was made
-
-The questions, responses, rubric and scripts were generated with Claude, an AI model. Some responses contain deliberate errors or gaps. The ratings, explanations, corrections and fact-checking are the repository owner's work.
-
-## Limitations
-
-The set is small, the responses are short, and there is a single rater. It does not rank any model.
