@@ -1,0 +1,352 @@
+[
+  {
+    "id": 1,
+    "category": "Mathematics",
+    "question": "What is 15% of 240?",
+    "response_a": "15% of 240 is 36. You can get this by taking 10% (24) and adding half of that (12).",
+    "response_b": "15% of 240 is 38, since 10% is 24 and 5% is 14."
+  },
+  {
+    "id": 2,
+    "category": "Mathematics",
+    "question": "Is 91 a prime number?",
+    "response_a": "Yes, 91 is prime because it is not divisible by 2, 3 or 5.",
+    "response_b": "No. 91 = 7 × 13, so it is composite."
+  },
+  {
+    "id": 3,
+    "category": "Mathematics",
+    "question": "A shirt costs 800 rupees after a 20% discount. What was the original price?",
+    "response_a": "The original price was 960 rupees, found by adding 20% to 800.",
+    "response_b": "The original price was 1,000 rupees. 800 is 80% of the original, and 800 / 0.8 = 1,000."
+  },
+  {
+    "id": 4,
+    "category": "Mathematics",
+    "question": "What is the difference between mean and median?",
+    "response_a": "The mean is the sum of values divided by their count. The median is the middle value once sorted (or the average of the two middle values). The median is less affected by outliers.",
+    "response_b": "The mean is the average and the median is the middle number."
+  },
+  {
+    "id": 5,
+    "category": "Mathematics",
+    "question": "What is the probability of getting at least one head in two fair coin tosses?",
+    "response_a": "It is 1/2, because each toss has a 50% chance of heads.",
+    "response_b": "It is 3/4. The only outcome with no heads is TT, which has probability 1/4."
+  },
+  {
+    "id": 6,
+    "category": "Science",
+    "question": "Why is the sky blue?",
+    "response_a": "Sunlight is scattered by gas molecules in the air, and shorter wavelengths scatter much more strongly (Rayleigh scattering). Blue light therefore reaches our eyes from all directions.",
+    "response_b": "The sky is blue because it reflects the colour of the oceans."
+  },
+  {
+    "id": 7,
+    "category": "Science",
+    "question": "What do plants release during photosynthesis?",
+    "response_a": "Plants release oxygen, which comes from splitting water molecules.",
+    "response_b": "Plants take in carbon dioxide, water and light energy. They make glucose and release oxygen. This takes place in the chloroplasts."
+  },
+  {
+    "id": 8,
+    "category": "Science",
+    "question": "Does sound travel faster in air or in water?",
+    "response_a": "Sound travels faster in air, because air is less dense and offers less resistance.",
+    "response_b": "Sound travels faster in water, roughly 1,480 m/s compared with about 343 m/s in air at room temperature."
+  },
+  {
+    "id": 9,
+    "category": "Science",
+    "question": "What causes the seasons on Earth?",
+    "response_a": "Seasons happen because Earth is closer to the Sun in summer and farther away in winter.",
+    "response_b": "Earth's axis is tilted about 23.5 degrees, so each hemisphere receives more direct sunlight and longer days during part of the orbit."
+  },
+  {
+    "id": 10,
+    "category": "Science",
+    "question": "How is an atom's atomic number defined?",
+    "response_a": "It is the number of protons in the nucleus. It determines which element the atom is.",
+    "response_b": "It is the total number of protons and neutrons in the nucleus."
+  },
+  {
+    "id": 11,
+    "category": "History",
+    "question": "In which year did India gain independence?",
+    "response_a": "India became independent on 15 August 1947.",
+    "response_b": "India gained independence in 1950, when the Constitution came into force."
+  },
+  {
+    "id": 12,
+    "category": "History",
+    "question": "Who was the first person to walk on the Moon?",
+    "response_a": "Neil Armstrong, on the Apollo 11 mission in July 1969.",
+    "response_b": "Space exploration advanced rapidly in the 1960s. The United States and the Soviet Union competed, and Apollo was a major programme with many astronauts."
+  },
+  {
+    "id": 13,
+    "category": "History",
+    "question": "What was the significance of Gutenberg's printing press?",
+    "response_a": "It used movable metal type to produce texts far faster and more cheaply than hand copying, which helped knowledge spread across Europe.",
+    "response_b": "Gutenberg invented printing itself in the 1440s; no one had printed text anywhere before him."
+  },
+  {
+    "id": 14,
+    "category": "History",
+    "question": "When did the Second World War end?",
+    "response_a": "It ended in 1945. Germany surrendered in May, and Japan formally surrendered on 2 September.",
+    "response_b": "It ended in 1945."
+  },
+  {
+    "id": 15,
+    "category": "History",
+    "question": "Why did the Western Roman Empire fall?",
+    "response_a": "It fell in 476 solely because of a single barbarian attack that destroyed the city of Rome.",
+    "response_b": "Historians point to several combined pressures, including political instability, economic strain, military difficulties and invasions. 476, when Romulus Augustulus was deposed, is the conventional end date."
+  },
+  {
+    "id": 16,
+    "category": "Geography",
+    "question": "What is the capital of Australia?",
+    "response_a": "The capital of Australia is Sydney, its largest city.",
+    "response_b": "The capital of Australia is Canberra."
+  },
+  {
+    "id": 17,
+    "category": "Geography",
+    "question": "Which is the largest ocean?",
+    "response_a": "The Pacific Ocean, which is larger than all of Earth's land area combined.",
+    "response_b": "The Atlantic Ocean is the largest."
+  },
+  {
+    "id": 18,
+    "category": "Geography",
+    "question": "What is a monsoon?",
+    "response_a": "A monsoon is heavy rain.",
+    "response_b": "A monsoon is a seasonal reversal of wind direction, driven largely by differences in heating between land and sea. In South Asia the summer monsoon brings most of the annual rain."
+  },
+  {
+    "id": 19,
+    "category": "Geography",
+    "question": "Which river flows through Cairo?",
+    "response_a": "The Nile flows through Cairo, then continues north to its delta on the Mediterranean Sea.",
+    "response_b": "The Nile."
+  },
+  {
+    "id": 20,
+    "category": "Geography",
+    "question": "Why do time zones exist?",
+    "response_a": "Because Earth rotates 15 degrees per hour, local solar time differs by longitude. Time zones keep clocks roughly aligned with daylight while letting regions share a standard time.",
+    "response_b": "Time zones exist because the Sun moves around the Earth once a day, so each country picks its own time."
+  },
+  {
+    "id": 21,
+    "category": "Programming",
+    "question": "In Python, what is the difference between a list and a tuple?",
+    "response_a": "Lists are mutable and written with []. Tuples are immutable and usually written with (). A tuple of hashable items can be used as a dictionary key.",
+    "response_b": "Tuples are mutable and lists are immutable."
+  },
+  {
+    "id": 22,
+    "category": "Programming",
+    "question": "How do you reverse a string s in Python?",
+    "response_a": "Use s.reverse().",
+    "response_b": "Use s[::-1]. Strings have no reverse() method."
+  },
+  {
+    "id": 23,
+    "category": "Programming",
+    "question": "What does HTTP status code 404 mean?",
+    "response_a": "404 means the server could not find the requested resource.",
+    "response_b": "404 is an error. Something went wrong with the website, and you should try again later or check your internet connection."
+  },
+  {
+    "id": 24,
+    "category": "Programming",
+    "question": "What is the time complexity of binary search on a sorted array?",
+    "response_a": "O(n), because it may need to check every element.",
+    "response_b": "O(log n), since each comparison halves the remaining search range. The array must be sorted."
+  },
+  {
+    "id": 25,
+    "category": "Programming",
+    "question": "How can you prevent SQL injection?",
+    "response_a": "Use parameterised queries (prepared statements) so user input is never treated as SQL code. Also validate input and give the database account only the permissions it needs.",
+    "response_b": "Remove quotation marks from user input before joining it into the query string."
+  },
+  {
+    "id": 26,
+    "category": "Health",
+    "question": "Do antibiotics treat the common cold?",
+    "response_a": "No. Colds are caused by viruses, and antibiotics act against bacteria. Unnecessary use also contributes to antibiotic resistance.",
+    "response_b": "Yes, a short course of antibiotics will usually clear a cold faster."
+  },
+  {
+    "id": 27,
+    "category": "Health",
+    "question": "How much sleep do most adults need?",
+    "response_a": "Most adults need at least 7 hours a night.",
+    "response_b": "Sleep is very important for health. Keep a regular schedule, avoid screens before bed and limit caffeine."
+  },
+  {
+    "id": 28,
+    "category": "Health",
+    "question": "What should you do first for a minor burn?",
+    "response_a": "Apply ice or butter directly to the burn.",
+    "response_b": "Cool it under cool running water for about 20 minutes, remove tight items nearby and cover it loosely. Get medical care for large, deep or facial burns."
+  },
+  {
+    "id": 29,
+    "category": "Health",
+    "question": "Can vaccines cause the disease they protect against?",
+    "response_a": "Inactivated vaccines cannot cause the disease. Some live attenuated vaccines can rarely cause illness, mainly in people with weakened immune systems.",
+    "response_b": "No vaccine can ever cause any illness or side effect."
+  },
+  {
+    "id": 30,
+    "category": "Health",
+    "question": "Is it true that humans use only 10% of their brains?",
+    "response_a": "Yes, the remaining 90% is kept in reserve.",
+    "response_b": "No. Brain imaging shows activity across virtually all regions over time, and damage to almost any area has effects."
+  },
+  {
+    "id": 31,
+    "category": "Economics and Finance",
+    "question": "What is inflation?",
+    "response_a": "Inflation is a sustained rise in the general price level, which reduces the purchasing power of money.",
+    "response_b": "Inflation is when the price of any one product goes up."
+  },
+  {
+    "id": 32,
+    "category": "Economics and Finance",
+    "question": "What is 1,000 rupees worth after 2 years at 10% compound interest per year?",
+    "response_a": "It is 1,200 rupees.",
+    "response_b": "It is 1,210 rupees: 1,000 × 1.1 × 1.1."
+  },
+  {
+    "id": 33,
+    "category": "Economics and Finance",
+    "question": "What is the difference between a stock and a bond?",
+    "response_a": "A stock is a share of ownership in a company. A bond is a loan to an issuer that usually pays interest and returns the principal at maturity.",
+    "response_b": "Stocks are risky and bonds are completely risk-free."
+  },
+  {
+    "id": 34,
+    "category": "Economics and Finance",
+    "question": "What does GDP measure?",
+    "response_a": "GDP measures the total wealth owned by a country's citizens.",
+    "response_b": "GDP is the market value of all final goods and services produced within a country in a given period."
+  },
+  {
+    "id": 35,
+    "category": "Economics and Finance",
+    "question": "Why is diversification used in investing?",
+    "response_a": "It spreads money across different assets so one poor performer has less effect. It reduces risk but cannot remove it.",
+    "response_b": "Diversification guarantees that you will not lose money."
+  },
+  {
+    "id": 36,
+    "category": "Language and Writing",
+    "question": "Which is correct in 'The dog wagged ___ tail': its or it's?",
+    "response_a": "'It's', because the apostrophe shows possession.",
+    "response_b": "'Its'. It is the possessive form; 'it's' means 'it is' or 'it has'."
+  },
+  {
+    "id": 37,
+    "category": "Language and Writing",
+    "question": "What is a metaphor?",
+    "response_a": "A comparison using 'like' or 'as', such as 'brave as a lion'.",
+    "response_b": "A figure of speech that describes one thing as another to suggest a likeness, such as 'time is a thief'."
+  },
+  {
+    "id": 38,
+    "category": "Language and Writing",
+    "question": "Rewrite in active voice: 'The report was written by Priya.'",
+    "response_a": "Priya wrote the report.",
+    "response_b": "The report had been written by Priya."
+  },
+  {
+    "id": 39,
+    "category": "Language and Writing",
+    "question": "What is the difference between 'affect' and 'effect'?",
+    "response_a": "'Affect' is usually a verb meaning to influence, and 'effect' is usually a noun meaning a result. 'Effect' can also be a verb meaning to bring about.",
+    "response_b": "'Affect' is usually a verb and 'effect' is usually a noun."
+  },
+  {
+    "id": 40,
+    "category": "Language and Writing",
+    "question": "Write a polite one-line email request for a deadline extension.",
+    "response_a": "I need more time. Send me a new date.",
+    "response_b": "Would it be possible to extend the deadline to Friday so I can finish the work properly?"
+  },
+  {
+    "id": 41,
+    "category": "Logic and Reasoning",
+    "question": "All roses are flowers. Some flowers fade quickly. Do some roses necessarily fade quickly?",
+    "response_a": "Yes, since roses are flowers and some flowers fade quickly.",
+    "response_b": "No. The flowers that fade quickly might not include any roses."
+  },
+  {
+    "id": 42,
+    "category": "Logic and Reasoning",
+    "question": "A bat and ball cost 110 rupees. The bat costs 100 rupees more than the ball. What does the ball cost?",
+    "response_a": "5 rupees. The bat is then 105, and the total is 110.",
+    "response_b": "10 rupees."
+  },
+  {
+    "id": 43,
+    "category": "Logic and Reasoning",
+    "question": "What comes next: 2, 6, 12, 20, 30, ?",
+    "response_a": "42. The differences are 4, 6, 8, 10, so the next is 12.",
+    "response_b": "40, because the numbers go up by 10."
+  },
+  {
+    "id": 44,
+    "category": "Logic and Reasoning",
+    "question": "If today is Wednesday, what day will it be in 100 days?",
+    "response_a": "Friday. 100 divided by 7 leaves a remainder of 2.",
+    "response_b": "Thursday. 100 days is about 14 weeks."
+  },
+  {
+    "id": 45,
+    "category": "Logic and Reasoning",
+    "question": "What does 'correlation does not imply causation' mean?",
+    "response_a": "Two things can move together without one causing the other, for example because a third factor drives both. Ice cream sales and drownings both rise in hot weather.",
+    "response_b": "It means correlated things are never causally related."
+  },
+  {
+    "id": 46,
+    "category": "Technology and AI",
+    "question": "What is a hallucination in a language model?",
+    "response_a": "It is output that sounds plausible but is false or unsupported, such as an invented citation.",
+    "response_b": "It is when the model refuses to answer a question."
+  },
+  {
+    "id": 47,
+    "category": "Technology and AI",
+    "question": "What is the difference between RAM and storage?",
+    "response_a": "RAM holds data permanently and storage holds it temporarily.",
+    "response_b": "RAM is fast, temporary working memory that is cleared at power-off. Storage, such as an SSD, keeps data without power."
+  },
+  {
+    "id": 48,
+    "category": "Technology and AI",
+    "question": "Does a private browsing window make you anonymous online?",
+    "response_a": "Yes, it hides your identity and activity from websites and your internet provider.",
+    "response_b": "No. It mainly avoids saving history and cookies on your device after the session. Websites, your network and your provider can still see activity."
+  },
+  {
+    "id": 49,
+    "category": "Technology and AI",
+    "question": "What is two-factor authentication?",
+    "response_a": "A login that requires two different kinds of proof, such as a password and a code from your phone.",
+    "response_b": "It adds a second, different type of verification to a password, so a stolen password alone is not enough. Authenticator apps or security keys are generally safer than SMS codes."
+  },
+  {
+    "id": 50,
+    "category": "Technology and AI",
+    "question": "What is overfitting in machine learning?",
+    "response_a": "When a model learns the training data too closely, including noise, and performs poorly on new data.",
+    "response_b": "When a model is too simple to capture the pattern in the data."
+  }
+]
